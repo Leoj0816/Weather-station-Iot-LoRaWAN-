@@ -4,8 +4,8 @@
 #include <time.h>
 
 // ======== Credenciales WiFi ========
-const char* WIFI_SSID = "Datic";
-const char* WIFI_PASS = "%4lc@ld14-TuLu4%2025*";
+const char* WIFI_SSID = "***";
+const char* WIFI_PASS = "***";
 
 // ======== AWS IoT ========
 const char* AWS_ENDPOINT = "a1xi7v9kwvwih2-ats.iot.us-west-2.amazonaws.com";
